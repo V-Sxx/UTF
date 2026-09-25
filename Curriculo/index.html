@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <title>Curriculo</title>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="./css/decoracao.css">
+    <link href="https://fonts.googleapis.com/css2?family=Roboto&display=swap" rel="stylesheet">
+    <title>Curriculo</title>
+</head>
+<body class="body-geral">
+    
+    <figure>
+        <img src="./imagens/empresario.avif" width="200" height="150" alt="foto de perfil">
+    </figure>
+
+    <section class = "nome">
+        <h1>Vinicius Capellini Dos Santos</h1>
+        <p id="categoria">Universitário</p>
+    </section><br>
+
+    <section class = "RESUMO">
+        <h2> RESUMO </h2>
+        <p> Estudante da Universidade Tecnológica Federal do Paraná (UTFPR), cursando o curso de Análise e Desenvolvimento de Sistemas que 
+         busca oportunidades para ingressar no mercado de trabalho.</p>
+    </section>
+
+    <h2> ODS que pretendo contribuir</h2>
+    <figure class= "Trabalho Decente e Crescimento Econômico">
+    
+        <img src="./imagens/odsimg.png" width="150" height="150" alt="OdsImg">
+        <figcaption class ="roboto"></figcaptionclass> Trabalho Decente e Crescimento Econômico </figcaption>
+    </figure><br>
+
+    <section class = "contato">
+        <h2> CONTATO</h2>
+            <ul> 
+                <li><img src="./icones/mail.svg" width="15" height="15" alt="Ícone de e-mail"> EMAIL = viniciuscapellini588@gmail.com</li>
+                <li><img src="./icones/phone.svg" width="15" height="15" alt="Ícone de telefone"> TELEFONE = (43) 9970-8050</li>
+                <li><img src="./icones/dev.svg" width="15" height="15" alt="Ícone do GitHub">  GITHUB:<a  href="#https://github.com/V-Sxx" target="_blank" rel="noopener">GitHub.com/V-Sxx</a></li>
+                <li><img src="./icones/linkedIn.svg" width="15" height="15" alt="Ícone do LinkedIn">  LINKEDIN:<a  href="https://www.linkedin.com/in/vinicius-capellini-dos-santos-a92210233/?isSelfProfile=true" target="_blank" rel="noopener">LinkedIn.com/vinicius-capellini-dos-santos</a></li>
+            </ul>
+    </section>
+ 
+    <section class = "habilidades">
+        <h2> HABILIDADES</h2>
+            <ul>
+                <li class="bold">HTML 5</li>
+                <li class="bold">Python</li>
+                <li class="bold">Java</li>
+                <li class="bold">Linguagem C</li>
+                <li class="italico">Sempre aprendendo algo a mais do ramo de desenvolvimento web/mobile</li>
+            </ul>
+    </section>
+
+    <section class = "formação">
+
+        <h2>FORMAÇÃO</h2>
+            <ul>
+                <li> [2° Periodo] Análise e Desenvolvimento de Sistemas - <strong>UTFPR</strong></li>
+                <li> Ensino Médio Tecnico em Administração completo</li>
+            </ul>
+    </section>
+
+
+    <button class="button" onclick="modal.showModal()">Contato</button>
+    <dialog id="modal" class = "modal">
+        <h2>Contato</h2>
+        <form>
+            <label for="nome">Nome: </label>
+            <input type="text" id="nome" name="nome" required placeholder="Digite seu nome"><br>
+            <label for="link">Instagram: </label>
+            <input type="url" id="link" name="Instagram" required placeholder="Seu instagram"><br>
+            <label for="whatsapp">Whatsapp:</label>
+            <input type="tel" id="whatsapp" name="whatsapp" required placeholder="Número do WhatsApp"><br>
+            <br>
+            
+            <button class="button" type="submit">Enviar</button>
+            <button class="button" type="button" onclick="modal.close()">Fechar</button>
+            </form>
+    </dialog>
+
+
+</body>
+</html>
