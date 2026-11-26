@@ -1,0 +1,916 @@
+.geral{
+    background-color: #F5F2E6;
+    font-family: 'Arial', sans-serif;
+    transition: 0.5s;
+}
+.geral.modEscAtivado{
+    background-color:#0D0221;
+}
+
+.cabecalho{
+    display: grid;
+    background-color: #FCEE09;
+    grid-template-columns: 160px minmax(0, 1fr);
+    grid-template-rows: 380px;
+    gap: 12px;
+    margin: -8px;
+    transition: 0.2s;
+
+}
+.logo{
+    background-color: #0D0221;
+    grid-column:1/2;    
+    grid-row: 1/-1;
+    height: 100%;
+    width: 100%;
+    container-type: size;
+    position: relative;
+    overflow: hidden;
+    transform-origin: center;
+    transition: 0.2s;
+
+}
+.logo img{
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    width: 100cqh;
+    height: 100cqw;
+    object-fit: contain;
+    transform: translate(-50%, -50%) rotate(-90deg);
+    
+}
+.fundo{
+    grid-column: 1 / 3;
+    grid-row: 1;
+    height: 100%;
+    background: url("../Imagens/wallpapersden.com_cyberpunk-2077-yellow-background_1920x1080.jpg") center / cover no-repeat;
+    background-position: center bottom;
+    transition: 0.2s;
+
+}
+.titulos{
+    font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+    grid-column: 2 / 3;
+    grid-row: 1;
+    z-index: 1;
+    align-self: center;
+    justify-self: center;
+    white-space: nowrap;
+    
+}
+.principal{
+    font-size: 102px;
+    transition: 0.2s;
+}
+.principal, .subtitulo{
+    margin: 0;
+    white-space: nowrap;
+}
+.subtitulo{
+    justify-self: center;
+    font-size: 20px;
+    transition: 0.2s;
+}
+.btCabecalho{
+    display: flex;
+    grid-column: 2/3;
+    grid-row: 1;
+    z-index:1;
+    justify-self: end;
+    align-self:start;
+    align-items:center;
+    justify-content:center;
+    margin: 10px;
+    gap:8px;
+}
+.btLogin{
+    background-color: #D6006F;
+    font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+    color:#1A0B2E;
+    height: 44px;
+    font-size: 32px;
+    border: none;
+    cursor: pointer;
+    border-radius: 16px;
+    transition: transform 0.2s, box-shadow 0.5s;
+    margin-right:8px;
+}
+.btHome{
+    background-color: #D6006F;
+    font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+    color:#1A0B2E;
+    height: 44px;
+    font-size: 32px;
+    border: none;
+    cursor: pointer;
+    border-radius: 16px;
+    transition: transform 0.2s, box-shadow 0.5s;
+    margin-right:8px;
+}
+.btHome:hover{
+    transform: scale(1.3);
+    box-shadow: 0 0 12px #1A0B2E;
+}
+.btLogin:hover{
+    transform: scale(1.3);
+    box-shadow: 0 0 12px #1A0B2E;
+}
+.linkButton{
+    color:#0D0221;
+}
+    
+.loginGrid{
+    display: grid;
+    grid-template-columns: 580px;
+    grid-template-rows: 4;
+    background-color: #FCEE09;
+    justify-self: center;
+    border-radius: 16px;
+    padding: 16px;
+    transition: 0.2s;
+}
+.infoLogin{
+    background-color: #0D0221;
+    height: 100%;
+    width: 100%;
+    justify-self: center;
+    border-radius: 16px;
+}
+.fontLogin{
+    font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+    color:#FCEE09;
+    font-size: 28px;
+    margin-top: 6px;
+    margin-left: 12px;
+    margin-bottom: 8px;
+}
+.inputLogin{
+    background-color: #0D0221;
+    height: 48px;
+    width: 95%;
+    border-radius: 4px;
+    font-size: 20px;
+    margin-left: 12px;
+    margin-bottom: 24px;
+    border: none;
+    color:aliceblue;
+}
+.btEnviarInfo{
+    display: flex;
+    background-color:#FCEE09;
+    height: 84px;
+    width: 64%;
+    margin-top: 12px;
+    margin-bottom: 12px;
+    justify-self: center;
+    justify-content: center;
+    align-items: center;
+    border: none;
+    border-radius: 12px;
+    transition: 0.2s, transform 0.2s, box-shadow 0.2s;
+}
+.btEnviarInfo:hover{
+    background-color:#D6006F;
+    transform: scale(1.02);
+    box-shadow: 0 0 12px #0D0221;
+}
+.btEnviarText{
+    font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+    font-size: 38px;
+    color:#0D0221;
+}
+.btEnviarText:hover{
+    color:#FCEE09
+}
+.topicoLogin{
+    display: grid;
+    grid-template-columns: 1fr;
+    grid-template-rows: 1;
+    background-color: #0D0221;
+    height: 75px;
+    width: 580px;
+    margin-top: 200px;
+    justify-self:center;
+    border-radius: 12px;
+    margin-bottom: 12px;
+    transition: 0.2s;
+}
+.tituloLogin{
+    font-family:Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+    color:#FCEE09;
+    font-size: 34px;
+    grid-column: auto;
+    grid-row: auto;
+    justify-self: center;
+    align-self: center;
+    margin-top: 14px;
+    transition: 0.2s;
+}
+
+.topicoLogin.modEscAtivado{
+    background-color:#FCEE09;
+}
+.tituloLogin.modEscAtivado{
+    color:#0D0221;
+}
+.btModEscuro{
+    display: flex;
+    background-color: #D6006F;
+    height: 44px;
+    width: 44px;
+    justify-content: center;
+    border: none;
+    cursor: pointer;
+    border-radius: 16px;
+    transition: transform 0.2s, box-shadow 0.5s;
+}
+.btModEscuro:hover{
+    transform: scale(1.3);
+    box-shadow:0 0 12px#1A0B2E;
+}
+.topicoProd{
+    display: grid;
+    grid-template-columns: 1;
+    grid-template-rows: 1;
+    background-color: #0D0221;
+    height: 75px;
+    width: 43%;
+    justify-self:center;
+    margin-top: 300px;
+    border-radius: 16px;
+    margin-bottom: 32px;
+    transition: 0.2s;
+}
+.topicoProd.modEscAtivado{
+    background-color:#FCEE09;
+}
+.vitrine {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    align-items: start;
+    background-color: transparent;
+    margin-left: 32px;
+    margin-right: 32px;
+    transition: 0.2s;
+}
+.prodVitrine {
+    background-color: #0D0221;
+    min-height: 220px;
+    width: 100%;
+    max-width: 360px;
+    justify-self: center;
+    border-radius: 16px;
+    transition: 0.2s, transform 0.2s, box-shadow 0.2s;
+}
+.prodVitrine:hover{
+    transform: scale(1.1);
+    box-shadow: 0 0 12px #FF2A6D;
+}
+
+.p1 { grid-column: 1; }
+.p2 { grid-column: 2; }
+.p3 { grid-column: 3; }
+.p4 { grid-column: 4; }
+
+.prodVitrine { grid-row: 1; }
+.detProd     { grid-row: 2; }
+.detProd[hidden] { display: none; }
+
+.prodVitrine { grid-row: 1; }
+.detProd     { grid-row: 2; }
+
+.prodVitrine.modEscAtivado{
+    background-color:#FCEE09;
+}
+.prodImgVitrine{
+    display: flex;
+    height: 260px;
+    min-width: 300px;
+    justify-self: center;
+    align-content: center;
+}
+.tituloProd{
+    display: flex;
+    font-family:Verdana, Geneva, Tahoma, sans-serif;
+    color:#FCEE09;
+    justify-content: center;
+    align-self: center;
+    margin: 12px;
+}
+.tituloProd.modEscAtivado{
+    color:#0D0221;
+}
+.prodDesc{
+    display: flex;
+    background-color:#FCEE09;
+    height: 150px;
+    font-family:Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+    font-size: 20px;
+    padding: 16px 16px;
+    justify-content:start;
+    align-self: center;
+    transition: 0.2s;
+}
+.prodDesc.modEscAtivado{
+    background-color:#2A1245;
+    color: #FCEE09;
+}
+.btDetalhes{
+    display: flex;
+    background-color:#D6006F;
+    height: 50px;
+    width: 100%;
+    justify-content: center;
+    align-items:center;
+    border: none;
+    padding: 16px;
+    cursor: pointer;
+    border-bottom-left-radius: 16px;
+    border-bottom-right-radius: 16px;
+    transition: 0.5s;
+}
+.btDetalhes:hover{
+    background-color: #0D0221; 
+}
+.btText{
+    font-family:Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+    font-size: 32px;
+    color:#F5F2E6;
+    transition: 0.5s;
+}
+.btText:hover{
+    color:#D6006F;
+}
+.detProd{
+    background-color:#D6006F;
+    grid-column: auto;
+    grid-row: 3;
+    height: 300px;
+    width: 360px;
+    justify-self: center;
+    border-bottom-left-radius: 16px;
+    border-bottom-right-radius: 16px;
+    margin-top: -45px;
+}
+.detText{
+    display: flex;
+    height: 150px;
+    font-family:Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+    font-size: 24px;
+    color:#F5F2E6;
+    padding: 16px 16px;
+    overflow-wrap: anywhere;
+    margin-top: 40px;
+}
+
+.topico{
+    display: grid;
+    grid-template-columns: 1;
+    grid-template-rows: 1;
+    background-color: #0D0221;
+    height: 75px;
+    width: 50%;
+    justify-self:center;
+    margin-top: 300px;
+    border-top-right-radius: 16px;
+    border-top-left-radius: 16px;
+    margin-left: 32px;
+    margin-right: 32px;
+    margin-bottom: -1px;
+    transition: 0.2s;
+}
+.topico.modEscAtivado{
+    background-color:#FCEE09;
+}
+.tituloTop{
+    font-family:Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+    color:#FCEE09;
+    font-size: 34px;
+    grid-column: auto;
+    grid-row: auto;
+    justify-self: center;
+    align-self: center;
+    transition: 0.2s;
+}
+.tituloTop.modEscAtivado{
+    color:#0D0221;
+}
+
+.medicanicos{
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    grid-template-rows: auto 1fr;  
+    background: url(/Imagens/Night-city.jpg) center / cover no-repeat;
+    margin-left: 32px;
+    margin-right: 32px;
+    border-radius:12px;
+    column-gap:24px;
+    padding: 24px;
+}
+.medicanicoInf{ 
+    display: grid;
+    grid-template-columns: auto minmax(0, 1fr);
+    grid-template-rows: auto 1fr; 
+    column-gap: 24px;  
+    background-color:#0D0221;
+    color:#F5F2E6;
+    grid-column: auto;
+    justify-self: center;
+    align-self:center;
+    height: 500px;
+    width: 95%;
+    opacity: 95%;
+    border-radius: 16px;
+    transition: 0.2s, transform 0.2s, box-shadow 0.5s;
+}
+.medicanicoInf:hover{
+    transform: scale(1.05);
+    box-shadow: 0 0 12px #FCEE09;
+}
+.fotoMedicanico{
+    grid-column: 1;
+    grid-row: 1/3;
+    height: 450px;
+    width: 300px;
+    margin: 24px;
+    margin-right: 0px;
+    border-radius:16px;
+    transition: 0.2s;
+}
+.tituloMed{
+    font-family:Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+    color:#FCEE09;
+    grid-column: 2;
+    grid-row: 1;
+    font-size:32px;
+    justify-self: center;
+    margin-top: 32px;
+}
+.medicanicoDesc{
+    grid-column: 2;
+    grid-row: 2;
+    font-family:Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+    color:#FCEE09;
+    font-size: 20px;
+    justify-self: center;
+    margin-top: 20px;
+}
+.btContatar{
+    background-color:#D6006F;
+    grid-column: 2;
+    grid-row: 3;
+    height: 85px;
+    width: 85%;
+    border: none;
+    padding: 16px;
+    cursor: pointer;
+    justify-self: end;
+    margin-right: 40px;
+    margin-top: -95px;
+    border-radius: 16px;
+    transition: 0.5s, box-shadow 0.5s;
+}
+.btContatar:hover{
+    border: 8px;
+    box-shadow:0 0 20px #D6006F;
+}
+.btContatarTit{
+    font-family:Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+    font-size: 35px;
+    color:#F5F2E6;
+}
+.rodape{
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    grid-template-rows: repeat(2, 1fr);
+    background-color:#0D0221;
+    height: 200px;
+    margin-left: 32px;
+    margin-right: 32px;
+    margin-top: 125px;
+    border-radius:16px;
+    column-gap:24px;
+    padding: 24px;
+    transition: 0.2s;
+}
+.rodape.modEscAtivado{
+    background-color:#FCEE09;
+}
+.rodapeInf{
+    background-color:#FCEE09;
+    grid-column: 1/-1;
+    grid-row: 1;
+    height:100%;
+    width: 100%;
+    border-radius: 16px;
+    justify-self: center;
+    align-self: center;
+    transition: 0.2s;
+}
+.rodapeInf.modEscAtivado{
+    background-color: #0D0221;
+}
+.rodapeTit{
+    font-family:Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+    font-size: 54px;
+    color:#0D0221;
+    justify-self: center;
+    align-self: center;
+    white-space: nowrap;
+    transition: 0.2s;
+}
+.rodapeTit.modEscAtivado{
+    color:#FCEE09;
+}
+.posGif{
+    grid-column:3;
+    grid-row: 2;
+    justify-self: end;
+}
+.ArasLogoPos{
+    grid-column: 1;
+    grid-row: 2;
+    justify-self: start;
+}
+.arasakaLogo{
+    height: 150px;
+    width: 450px;
+    transition: 0.2s;
+}
+.gifTraumaTeam{
+    height: 159px;
+    width: 350px;
+    transition: 0.2s;
+}
+.t1{
+    font-size:34px;
+}
+.t2{
+    font-size: 32px;
+}
+
+@media(max-width: 1780px){
+    .btContatar{
+        justify-self: center;
+        margin-top: -80px;
+        height: 75px;
+        width: 180px;
+    }
+    .btContatarTit{
+        font-size: 32px;
+    }
+    .medicanicoDesc{
+        font-size: 17px;
+    }
+}
+
+@media (max-width: 1600px) {
+    .vitrine {
+        grid-template-columns: repeat(2, 1fr);
+        grid-template-rows: auto;
+        gap: 16px;
+    }
+    .prodVitrine{
+        max-width: 550px;
+        width: 100%;
+        
+    }
+    .detProd{
+        max-width: 550px;
+        width: 100%;
+    }
+    .p1, .p3 { grid-column: 1; }
+    .p2, .p4 { grid-column: 2; }
+
+    .prodVitrine.p1, .prodVitrine.p2 { grid-row: 1; }
+    .detProd.p1, .detProd.p2 { grid-row: 2; }
+    .prodVitrine.p3, .prodVitrine.p4 { grid-row: 3; }
+    .detProd.p3, .detProd.p4         { grid-row: 4; }
+    
+    .medicanicoInf{
+        height: 420px;
+        width: 700px;
+    }
+    .fotoMedicanico{
+        height: 380px;
+        width: 220px;
+    }
+    .medicanicoDesc{
+        font-size: 17px;
+    }
+    .btContatar{
+        justify-self: center;
+        margin-top: -80px;
+        height: 64px;
+        width: 180px;
+    }
+    .btContatarTit{
+        font-size: 24px;
+    }
+    .topicoProd{
+        width: 800px;
+    }
+    
+    .tituloTop.t2{
+        font-size: 28px;
+    }
+}
+
+@media(max-width: 1530px){
+    .medicanicoInf{
+        height: 350px;
+        width: 520px;
+    }
+    .medicanicoDesc{
+        font-size: 13px;
+    }
+    .tituloMed{
+        font-size: 20px;
+    }
+    .fotoMedicanico{
+        height: 300px;
+        width: 175px;
+    }
+    .btContatar{
+        justify-self: center;
+        margin-top: -70px;
+        height: 50px;
+        width: 150px;
+    }
+    .btContatarTit{
+        font-size: 24px;
+    }
+}
+
+@media(max-width:1300px){
+    .medicanicos{
+        grid-template-columns: 1fr;
+        gap: 12px;
+    }
+    .medicanicoInf{
+            grid-template-rows: auto;
+            height: 470px;
+            width: 740px;
+
+        }
+        .fotoMedicanico{
+            height: 420px;
+            width: 240px;
+        }
+        .tituloMed{
+            margin-bottom: -120px;
+            font-size: 44px;
+            margin-top: none;
+        }
+        .medicanicoDesc{
+            font-size: 19px;
+            margin-top: 0px;
+        }
+        .btContatar{
+            margin-top: -90px;
+            height: 64px;
+            width: 220px;
+        }
+        .btContatarTit{
+            font-size: 32px;
+        }
+        .topico{
+            width: 720px;
+        }
+        .tituloTop.t2{
+            font-size: 30px;
+        }
+        
+        .rodapeTit{
+            font-size: 32px;
+        }
+        .arasakaLogo{
+            height: 150px;
+            width: 250px;
+        }
+        .gifTraumaTeam{
+            height: 140px;
+            width: 190px;
+            justify-self: last baseline;
+        }
+    }
+
+@media(max-width: 1000px){
+    .medicanicoInf{
+        height: 420px;
+        width:590px;
+    }
+    .tituloMed{
+        font-size: 30px;
+    }
+    .medicanicoDesc{
+        font-size: 17px;
+    }
+    .fotoMedicanico{
+        height: 380px;
+        width: 190px;
+    }
+    .btContatar{
+        height: 52px;
+        width: 140px;
+        margin-top: -80px;
+    }
+    .btContatarTit{
+        font-size: 20px;
+    }
+    .principal{
+        font-size: 68px;
+    }
+    .topicoProd{
+        width: 640px;
+    }
+    .topico{
+        width: 640px;
+    }
+    .tituloTop.t2{
+        font-size: 26px;
+    }
+}
+
+@media(max-width: 830px){
+    .medicanicoInf{
+        height: 420px;
+        width: 515px;
+    }
+    .medicanicoDesc{
+        font-size: 16px;
+    }   
+    .fotoMedicanico{
+        height: 380px;
+        width: 165px;
+        margin-right: 0px;
+    }
+    .tituloMed{
+        font-size: 26px;
+    }
+    .topicoProd{
+        margin-top: 120px;
+    }
+    .topico{
+        margin-top: 120px;
+        height: 62px;
+        width: 590px
+    }
+    .btContatar{
+        margin-top: -80px;
+    }
+    .vitrine{
+        grid-template-columns: 1fr;
+        grid-template-rows: auto;
+        
+    }
+    .prodVitrine{
+        max-width: 500px;
+        width: 100%;
+    }
+    .prodDesc{
+        font-size: 20px;
+    }
+    .detText{
+        font-size: 18px;
+    }
+    .prodImgVitrine{
+        min-height: 80px;
+        height: 140px;
+        width: 100px;
+        min-width: 100px;
+    }
+    .detProd{
+        height: 160px;
+        max-width: 580px;
+        width: 100%;
+    }
+    .prodVitrine,
+    .detProd {
+        padding: 0px;
+}
+    
+    .vitrine > .prodVitrine,
+    .vitrine > .detProd {
+        grid-column: 1;
+        grid-row: auto;
+}
+
+    .prodVitrine.p1 { grid-row: 1; }
+    .detProd.p1     { grid-row: 2; }
+    .prodVitrine.p2 { grid-row: 3; }
+    .detProd.p2     { grid-row: 4; }
+    .prodVitrine.p3 { grid-row: 5; }
+    .detProd.p3     { grid-row: 6; }
+    .prodVitrine.p4 { grid-row: 7; }
+    .detProd.p4     { grid-row: 8; }
+    
+    .rodapeInf{
+        height: 40px;
+    }
+    .arasakaLogo{
+        height: 120px;
+        width: 150px;
+    }
+    .gifTraumaTeam{
+        height: 110px;
+        width: 150px;
+        justify-self: last baseline;
+    }
+    .loginGrid{
+        grid-template-columns: 380px;
+    }
+    .topicoLogin{
+        width: 380px;
+    }
+    .btEnviarInfo{
+        height: 64px;
+    }
+    .btEnviarText{
+        font-size: 32px;
+    }
+}
+
+@media(max-width: 700px){
+    .cabecalho{
+        grid-template-rows: 280px;
+    }
+    .principal{
+        font-size:44px;
+    }
+    .subtitulo{
+        font-size: 14px;
+    }
+}
+
+@media(max-width: 680px){
+    .cabecalho{
+        grid-template-rows: 210px;
+    }
+    .medicanicos{
+        grid-template-rows: auto;
+        justify-content: center;
+    }
+    .fotoMedicanico{
+        height: 84px;
+        width: 80px;
+        grid-row: 1;
+        align-self: baseline;
+        margin-right: 45px;
+    }
+    .medicanicoInf{
+        margin-left: -16px;
+        width: 360px;
+    }
+    .tituloMed{
+        font-size: 22px;
+        margin-bottom: 0px;
+        grid-row: 1;
+        grid-column: 1;
+        margin-left: 120px;
+    }
+    .medicanicoDesc{
+        grid-row: 2;
+        grid-column: auto;
+        font-size: 16px;
+        margin-top: -32px;
+        margin-left: 24px;
+    }
+    .btContatar{
+        height: 44px;
+        margin-top: 0px;
+        grid-row: 3;
+        grid-column: 1;
+        margin-left: 58px;
+    }
+    .btContatarTit{
+        margin-top: -6px;
+    }
+    .topicoProd{
+        width: 500px;
+    }
+    .tituloTop.t1{
+        font-size: 30px;
+    }
+    .topico{
+        height: 44px;
+        width: 380px;
+    }
+    .tituloTop.t2{
+        font-size: 16px;
+    }
+}
+
+@media(max-width: 500px){
+    .principal{
+        font-size:38px;
+    }
+    .topicoProd{
+        width:430px;
+
+    }
+    .tituloTop.t1{
+        font-size: 26px;
+    }
+}
